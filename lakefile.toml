@@ -1,0 +1,6 @@
+name = "AnsoniaCharter"
+version = "0.1.0"
+defaultTargets = ["AnsoniaCharter"]
+
+[[lean_lib]]
+name = "AnsoniaCharter"
